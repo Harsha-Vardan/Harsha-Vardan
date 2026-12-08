@@ -12,6 +12,15 @@ I'm a Computer Science undergraduate at **IIIT Dharwad**, pursuing a B.Tech in D
 - Interested in backend engineering, system design, and applied machine learning
 - Solved 500+ problems on LeetCode
 
+## Experience
+
+**Software Development Engineer Intern** · [stack-rbpfinvis](https://github.com/stack-rbpfinvis) · Oct – Present
+
+Contributing to backend reliability and product quality across [mego-forex](https://github.com/stack-rbpfinvis/mego-forex) and [Mego-Whitelable](https://github.com/stack-rbpfinvis/Mego-Whitelable).
+
+- Added real-PostgreSQL race-test coverage and integrated the tests into CI for financial workflows ([PR #214](https://github.com/stack-rbpfinvis/mego-forex/pull/214), [PR #215](https://github.com/stack-rbpfinvis/mego-forex/pull/215)).
+- Added a database-aware readiness endpoint and improved Forex/SIM admin status handling ([PR #196](https://github.com/stack-rbpfinvis/mego-forex/pull/196), [PR #194](https://github.com/stack-rbpfinvis/mego-forex/pull/194)).
+
 ## Tech Stack
 
 | Area | Technologies |
