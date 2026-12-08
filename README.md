@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Harsha%20Vardan&fontSize=46&fontColor=FFFFFF&fontAlignY=35&desc=AI%20%7C%20Backend%20Engineering%20%7C%20Developer%20Tools&descSize=17&descAlignY=58&animation=fadeIn" alt="Harsha Vardan — AI, backend engineering, and developer tools" />
+  <img src="./assets/profile-hero.svg" width="100%" alt="Harsha Vardan — AI builder and backend engineer" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+AI-powered+products;Exploring+RAG+and+agentic+systems;Designing+reliable+backend+services" alt="Building AI-powered products, exploring RAG and agentic systems, designing reliable backend services" />
 </div>
@@ -18,8 +18,10 @@ I'm a Computer Science undergraduate at **IIIT Dharwad**, pursuing a B.Tech in D
 
 Contributing to backend reliability and product quality across [mego-forex](https://github.com/stack-rbpfinvis/mego-forex) and [Mego-Whitelable](https://github.com/stack-rbpfinvis/Mego-Whitelable).
 
-- Added real-PostgreSQL race-test coverage and integrated the tests into CI for financial workflows ([PR #214](https://github.com/stack-rbpfinvis/mego-forex/pull/214), [PR #215](https://github.com/stack-rbpfinvis/mego-forex/pull/215)).
-- Added a database-aware readiness endpoint and improved Forex/SIM admin status handling ([PR #196](https://github.com/stack-rbpfinvis/mego-forex/pull/196), [PR #194](https://github.com/stack-rbpfinvis/mego-forex/pull/194)).
+**103 PRs opened · 72 merged · 67 merged fix PRs**
+
+- **Reliability & testing:** Added real-PostgreSQL race-test coverage and integrated the suites into CI for financial workflows ([PR #214](https://github.com/stack-rbpfinvis/mego-forex/pull/214), [PR #215](https://github.com/stack-rbpfinvis/mego-forex/pull/215)).
+- **Backend & product fixes:** Added database-aware readiness, corrected Forex/SIM admin statuses, patched frontend dependency advisories, and removed an unnecessary public rate-refresh endpoint ([PR #196](https://github.com/stack-rbpfinvis/mego-forex/pull/196), [PR #194](https://github.com/stack-rbpfinvis/mego-forex/pull/194), [PR #191](https://github.com/stack-rbpfinvis/mego-forex/pull/191), [PR #187](https://github.com/stack-rbpfinvis/mego-forex/pull/187)).
 
 ## Tech Stack
 
@@ -36,12 +38,14 @@ Contributing to backend reliability and product quality across [mego-forex](http
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Harsha-Vardan/secure_share"><img src="./assets/projects/secure-share.svg" width="100%" alt="SecureShare project banner" /></a>
       <h3>🔐 SecureShare</h3>
       <p>Share files with client-side AES-256-GCM encryption and time-limited links. Files are encrypted in the browser before upload.</p>
       <p><code>Security</code> <code>Full Stack</code></p>
       <a href="https://github.com/Harsha-Vardan/secure_share">Source</a> · <a href="https://secure-share-pi-rust.vercel.app/">Live demo</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Harsha-Vardan/Code_Lens"><img src="./assets/projects/code-lens.svg" width="100%" alt="CodeLens project banner" /></a>
       <h3>🧠 CodeLens</h3>
       <p>Ask questions about a codebase and get grounded answers with exact file and line citations.</p>
       <p><code>RAG</code> <code>Developer Tools</code></p>
@@ -50,12 +54,14 @@ Contributing to backend reliability and product quality across [mego-forex](http
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Harsha-Vardan/EdgeCache"><img src="./assets/projects/edgeguard.svg" width="100%" alt="EdgeGuard project banner" /></a>
       <h3>🛡️ EdgeGuard</h3>
       <p>A Python traffic-governance engine and reverse proxy designed to protect backend services.</p>
       <p><code>Backend</code> <code>Networking</code></p>
       <a href="https://github.com/Harsha-Vardan/EdgeCache">Explore repository →</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Harsha-Vardan/FinWise"><img src="./assets/projects/finwise.svg" width="100%" alt="FinWise project banner" /></a>
       <h3>💸 FinWise</h3>
       <p>A local-first personal-finance workspace with a React client, Express API, and Python AI core.</p>
       <p><code>AI</code> <code>FinTech</code></p>
@@ -64,12 +70,14 @@ Contributing to backend reliability and product quality across [mego-forex](http
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Harsha-Vardan/MultiAgent_System"><img src="./assets/projects/smart-classroom.svg" width="100%" alt="AI Smart Classroom project banner" /></a>
       <h3>🏫 AI Smart Classroom</h3>
       <p>An AI-powered classroom platform with a FastAPI backend, Next.js frontend, and MongoDB.</p>
       <p><code>AI</code> <code>EdTech</code></p>
       <a href="https://github.com/Harsha-Vardan/MultiAgent_System">Explore repository →</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Harsha-Vardan/Lenny-Growth-Assistant"><img src="./assets/projects/lenny-growth.svg" width="100%" alt="Lenny Growth Assistant project banner" /></a>
       <h3>🎙️ Lenny Growth Assistant</h3>
       <p>A RAG assistant that answers product and growth questions with citations from podcast transcripts.</p>
       <p><code>RAG</code> <code>Product</code></p>
@@ -78,12 +86,14 @@ Contributing to backend reliability and product quality across [mego-forex](http
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Harsha-Vardan/RetinaGuard"><img src="./assets/projects/retinaguard.svg" width="100%" alt="RetinaGuard project banner" /></a>
       <h3>👁️ RetinaGuard</h3>
       <p>Research into lesion-guided, causally informed diabetic-retinopathy diagnosis.</p>
       <p><code>AI Research</code> <code>Healthcare</code></p>
       <a href="https://github.com/Harsha-Vardan/RetinaGuard">Explore repository →</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Harsha-Vardan/CCN-DNS"><img src="./assets/projects/dns-resolver.svg" width="100%" alt="DNS Resolution Service project banner" /></a>
       <h3>🌐 DNS Resolution Service</h3>
       <p>An RFC 1035 recursive resolver with a C++ engine, Python REST API, and web dashboard.</p>
       <p><code>Systems</code> <code>C++</code></p>

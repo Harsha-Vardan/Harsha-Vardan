@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">EdgeGuard, traffic governance and reverse proxy</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#062b32"/><stop offset="1" stop-color="#047857"/></linearGradient></defs>
+  <rect width="640" height="160" rx="18" fill="url(#g)"/>
+  <circle cx="542" cy="78" r="74" fill="#6ee7b7" opacity=".12"/>
+  <path d="M544 39 580 53v25c0 25-16 39-36 49-20-10-36-24-36-49V53z" fill="none" stroke="#a7f3d0" stroke-width="6" stroke-linejoin="round"/>
+  <path d="m528 79 11 11 22-25" fill="none" stroke="#6ee7b7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="65" fill="#a7f3d0" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">BACKEND  /  NETWORKING</text>
+  <text x="36" y="101" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700">Protect every request</text>
+  <text x="36" y="128" fill="#d1fae5" font-family="Arial,sans-serif" font-size="15">Traffic governance at the edge</text>
+</svg>

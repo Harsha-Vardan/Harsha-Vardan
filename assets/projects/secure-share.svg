@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">Secure file sharing, security and privacy</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102047"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+  <rect width="640" height="160" rx="18" fill="url(#g)"/>
+  <circle cx="540" cy="76" r="76" fill="#38bdf8" opacity=".12"/>
+  <path d="M526 62v-9a18 18 0 0 1 36 0v9" fill="none" stroke="#a5f3fc" stroke-width="7" stroke-linecap="round"/>
+  <rect x="516" y="62" width="56" height="48" rx="10" fill="#67e8f9"/>
+  <circle cx="544" cy="84" r="5" fill="#164e63"/>
+  <path d="M544 88v9" stroke="#164e63" stroke-width="4" stroke-linecap="round"/>
+  <text x="36" y="65" fill="#bae6fd" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">SECURITY  /  FULL STACK</text>
+  <text x="36" y="101" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700">Private by design</text>
+  <text x="36" y="128" fill="#dbeafe" font-family="Arial,sans-serif" font-size="15">Encrypted in the browser before upload</text>
+</svg>

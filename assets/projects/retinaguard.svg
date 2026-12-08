@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">RetinaGuard, diabetic retinopathy research</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102b46"/><stop offset="1" stop-color="#0e7490"/></linearGradient></defs>
+  <rect width="640" height="160" rx="18" fill="url(#g)"/>
+  <circle cx="542" cy="78" r="76" fill="#67e8f9" opacity=".12"/>
+  <path d="M497 80c24-30 67-30 91 0-24 30-67 30-91 0z" fill="none" stroke="#a5f3fc" stroke-width="6"/>
+  <circle cx="543" cy="80" r="16" fill="none" stroke="#67e8f9" stroke-width="6"/>
+  <circle cx="543" cy="80" r="6" fill="#e0f2fe"/>
+  <text x="36" y="65" fill="#a5f3fc" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">AI RESEARCH  /  HEALTHCARE</text>
+  <text x="36" y="101" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700">See the signal sooner</text>
+  <text x="36" y="128" fill="#cffafe" font-family="Arial,sans-serif" font-size="15">Lesion-guided diabetic-retinopathy research</text>
+</svg>
