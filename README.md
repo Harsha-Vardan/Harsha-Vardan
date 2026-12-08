@@ -31,24 +31,76 @@ Contributing to backend reliability and product quality across [mego-forex](http
 | Data | MongoDB, PostgreSQL, Redis |
 | Tools | Git, Docker, AWS |
 
-## Selected Projects
+## Featured Projects
 
-| Project | Overview |
-| --- | --- |
-| [SecureShare](https://github.com/Harsha-Vardan/secure_share) · [Live demo](https://secure-share-pi-rust.vercel.app/) | Secure file sharing with client-side AES-256-GCM encryption and time-limited share links. |
-| [CodeLens](https://github.com/Harsha-Vardan/Code_Lens) | RAG-powered code intelligence that answers codebase questions with file and line citations. |
-| [EdgeGuard](https://github.com/Harsha-Vardan/EdgeCache) | Python traffic-governance engine and reverse proxy for protecting backend services. |
-| [FinWise](https://github.com/Harsha-Vardan/FinWise) | AI-powered personal finance workspace with a React client, Express API, and Python AI core. |
-| [RetinaGuard](https://github.com/Harsha-Vardan/RetinaGuard) | Research project exploring lesion-guided, causally informed diabetic-retinopathy diagnosis. |
-| [AI Smart Classroom](https://github.com/Harsha-Vardan/MultiAgent_System) | AI-powered classroom platform built with FastAPI, Next.js, and MongoDB. |
-| [Lenny Growth Assistant](https://github.com/Harsha-Vardan/Lenny-Growth-Assistant) | RAG assistant that answers product and growth questions with citations from podcast transcripts. |
-| [DNS Resolution Service](https://github.com/Harsha-Vardan/CCN-DNS) | RFC 1035 recursive DNS resolver with a C++ engine, Python REST API, and web dashboard. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 SecureShare</h3>
+      <p>Share files with client-side AES-256-GCM encryption and time-limited links. Files are encrypted in the browser before upload.</p>
+      <p><code>Security</code> <code>Full Stack</code></p>
+      <a href="https://github.com/Harsha-Vardan/secure_share">Source</a> · <a href="https://secure-share-pi-rust.vercel.app/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 CodeLens</h3>
+      <p>Ask questions about a codebase and get grounded answers with exact file and line citations.</p>
+      <p><code>RAG</code> <code>Developer Tools</code></p>
+      <a href="https://github.com/Harsha-Vardan/Code_Lens">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ EdgeGuard</h3>
+      <p>A Python traffic-governance engine and reverse proxy designed to protect backend services.</p>
+      <p><code>Backend</code> <code>Networking</code></p>
+      <a href="https://github.com/Harsha-Vardan/EdgeCache">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💸 FinWise</h3>
+      <p>A local-first personal-finance workspace with a React client, Express API, and Python AI core.</p>
+      <p><code>AI</code> <code>FinTech</code></p>
+      <a href="https://github.com/Harsha-Vardan/FinWise">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏫 AI Smart Classroom</h3>
+      <p>An AI-powered classroom platform with a FastAPI backend, Next.js frontend, and MongoDB.</p>
+      <p><code>AI</code> <code>EdTech</code></p>
+      <a href="https://github.com/Harsha-Vardan/MultiAgent_System">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎙️ Lenny Growth Assistant</h3>
+      <p>A RAG assistant that answers product and growth questions with citations from podcast transcripts.</p>
+      <p><code>RAG</code> <code>Product</code></p>
+      <a href="https://github.com/Harsha-Vardan/Lenny-Growth-Assistant">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👁️ RetinaGuard</h3>
+      <p>Research into lesion-guided, causally informed diabetic-retinopathy diagnosis.</p>
+      <p><code>AI Research</code> <code>Healthcare</code></p>
+      <a href="https://github.com/Harsha-Vardan/RetinaGuard">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 DNS Resolution Service</h3>
+      <p>An RFC 1035 recursive resolver with a C++ engine, Python REST API, and web dashboard.</p>
+      <p><code>Systems</code> <code>C++</code></p>
+      <a href="https://github.com/Harsha-Vardan/CCN-DNS">Explore repository →</a>
+    </td>
+  </tr>
+</table>
 
 <details>
-  <summary><strong>More projects</strong></summary>
+  <summary><strong>Explore more projects</strong></summary>
   <br />
 
-  [Study Assistant](https://github.com/Harsha-Vardan/Study_Assistant) · [EVE Healthcare](https://github.com/Harsha-Vardan/Eve-HealthCare) · [Node.js Load Balancer](https://github.com/Harsha-Vardan/load-balancer) · [FreightTiger Cost Intelligence](https://github.com/Harsha-Vardan/Freighttiger-Assignment) · [Smart-Pack](https://github.com/Harsha-Vardan/Smart-Pack)
+  - [Study Assistant](https://github.com/Harsha-Vardan/Study_Assistant) — Turn notes into AI-generated flashcards and quizzes.
+  - [EVE Healthcare](https://github.com/Harsha-Vardan/Eve-HealthCare) — Diagnostic booking and payment backend API.
+  - [Node.js Load Balancer](https://github.com/Harsha-Vardan/load-balancer) — HTTP load balancer with round-robin and least-connections strategies.
+  - [FreightTiger Cost Intelligence](https://github.com/Harsha-Vardan/Freighttiger-Assignment) — Shipment-cost monitoring and evidence-based analysis.
+  - [Smart-Pack](https://github.com/Harsha-Vardan/Smart-Pack) — Packing assistant that uses the 0/1 knapsack algorithm.
 </details>
 
 ## Problem Solving
