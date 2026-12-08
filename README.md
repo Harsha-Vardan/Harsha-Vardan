@@ -42,6 +42,12 @@ I'm a Computer Science undergraduate at **IIIT Dharwad**, pursuing a B.Tech in D
   [Study Assistant](https://github.com/Harsha-Vardan/Study_Assistant) · [EVE Healthcare](https://github.com/Harsha-Vardan/Eve-HealthCare) · [Node.js Load Balancer](https://github.com/Harsha-Vardan/load-balancer) · [FreightTiger Cost Intelligence](https://github.com/Harsha-Vardan/Freighttiger-Assignment) · [Smart-Pack](https://github.com/Harsha-Vardan/Smart-Pack)
 </details>
 
+## Problem Solving
+
+<div align="center">
+  <img src="https://leetcard.jacoblin.cool/Harsha1023?theme=dark&font=Fira+Code&ext=heatmap" alt="LeetCode statistics and activity heatmap for Harsha1023" />
+</div>
+
 ## GitHub Stats
 
 <div align="center">
