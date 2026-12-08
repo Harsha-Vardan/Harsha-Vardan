@@ -45,8 +45,8 @@ I'm a Computer Science undergraduate at **IIIT Dharwad**, pursuing a B.Tech in D
 ## GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Harsha-Vardan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsha-Vardan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Harsha-Vardan&theme=tokyonight" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Harsha-Vardan&theme=tokyonight" alt="Most used programming languages across repositories" />
   <br />
   <img src="https://streak-stats.demolab.com?user=Harsha-Vardan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
